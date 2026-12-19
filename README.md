@@ -1,16 +1,16 @@
-## Hi there 👋
+# Francis Njuguna | Automation Engineer
 
-<!--
-**francisnjuguna1/francisnjuguna1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical tools that replace manual tracking in real businesses.
 
-Here are some ideas to get you started:
+## What I Build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python and SQLite systems that track daily business records
+- Automated reports exported to Excel
+
+## Current Projects
+
+- poultry-operations-system: Tracks eggs, buyer debts, flock performance, medication schedules and daily profit and loss for poultry farms
+
+## Stack
+
+Python, SQLite, JSON
